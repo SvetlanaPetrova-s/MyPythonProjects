@@ -7,9 +7,9 @@ while True:
     guess = int(input('Введите число '))
     if guess< number:
         print('ваше число меньше, что задано')
-    if guess > number:
+    elif guess > number:
         print('Ваше число больше, чем задано')
-    if guess == number:
+    elif guess == number:
         break
 print('Отлично, угадали')
 
